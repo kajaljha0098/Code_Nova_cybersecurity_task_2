@@ -1,0 +1,9 @@
+# Authentication Log Failure & Brute-Force Monitor
+# ------------------------------------------------
+# This project uses ONLY the Python standard library (Python 3.13 recommended),
+# so there is nothing to install. This file is kept so that
+#     pip install -r requirements.txt
+# works and succeeds without downloading anything.
+#
+# Optional (NOT required): a nicer test runner
+# pytest>=8.0

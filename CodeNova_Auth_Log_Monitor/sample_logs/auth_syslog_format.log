@@ -1,0 +1,17 @@
+Feb 30 03:29:00 demo-server sshd[1]: Failed password for root from 203.0.113.50 port 1 ssh2
+Mar 14 03:30:10 demo-server sshd[2101]: Failed password for root from 203.0.113.50 port 61163 ssh2
+Mar 14 03:30:15 demo-server sshd[2102]: Failed password for root from 203.0.113.50 port 55650 ssh2
+Mar 14 03:30:20 demo-server sshd[2103]: Failed password for admin from 203.0.113.50 port 45678 ssh2
+Mar 14 03:30:25 demo-server sshd[2104]: Failed password for admin from 203.0.113.50 port 57343 ssh2
+Mar 14 03:30:30 demo-server sshd[2105]: Failed password for invalid user oracle from 203.0.113.50 port 40014 ssh2
+Mar 14 03:30:35 demo-server sshd[2106]: Failed password for root from 203.0.113.50 port 52165 ssh2
+Mar 14 03:30:40 demo-server sshd[2107]: Failed password for invalid user pi from 203.0.113.50 port 52309 ssh2
+Mar 14 03:30:45 demo-server sshd[2108]: Failed password for admin from 203.0.113.50 port 58668 ssh2
+Mar 14 07:45:00 demo-server sshd[2109]: Accepted password for erin from 192.0.2.40 port 58276 ssh2
+Mar 14 07:45:01 demo-server sshd[2110]: pam_unix(sshd:session): session opened for user erin(uid=1001) by (uid=0)
+Mar 14 07:45:02 demo-server sshd[2111]: Received disconnect from 192.0.2.40 port 42709:11: disconnected by user
+Mar 14 09:00:15 demo-server sshd[2112]: Failed password for frank from 198.51.100.88 port 47602 ssh2
+Mar 14 10:30:15 demo-server sshd[2113]: Failed password for frank from 198.51.100.88 port 42155 ssh2
+Mar 14 11:11:11 demo-server sshd[2114]: Failed password for erin from 192.0.2.40 port 53135 ssh2
+Mar 14 12:00:15 demo-server sshd[2115]: Failed password for frank from 198.51.100.88 port 52540 ssh2
+Mar 14 14:00:03 demo-server sshd[2116]: Accepted password for frank from 192.0.2.41 port 43201 ssh2

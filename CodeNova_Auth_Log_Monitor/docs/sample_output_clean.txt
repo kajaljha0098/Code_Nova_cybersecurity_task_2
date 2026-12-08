@@ -1,0 +1,46 @@
+==============================================================================
+ AUTHENTICATION LOG FAILURE & BRUTE-FORCE MONITOR - SECURITY REPORT
+==============================================================================
+Log source     : sample_logs/auth_clean.log
+Log period     : 2025-03-14 08:00:01  ->  2025-03-14 15:01:30
+Lines analysed : 9 (ignored non-login/invalid lines: 2)
+
+1. SUMMARY
+------------------------------------------------------------------------------
+Successful logins    : 5
+Failed logins        : 2
+IPs with failures    : 2
+Suspicious IPs       : 0
+Brute-force IPs      : 0
+OVERALL RISK LEVEL   : LOW
+
+2. DETECTION SETTINGS
+------------------------------------------------------------------------------
+Suspicious IP : 3 or more failed logins in total
+Brute force   : 5 or more failed logins within 300 seconds
+
+3. FAILED LOGINS BY IP ADDRESS
+------------------------------------------------------------------------------
+IP address  Failures  Users  First failure        Last failure         Severity
+----------  --------  -----  -------------------  -------------------  --------
+192.0.2.10  1         1      2025-03-14 15:01:01  2025-03-14 15:01:01  LOW
+192.0.2.20  1         1      2025-03-14 09:40:00  2025-03-14 09:40:00  LOW
+
+4. ALERT DETAILS (suspicious and brute-force IPs)
+------------------------------------------------------------------------------
+No suspicious activity detected with the current settings.
+
+5. MOST TARGETED USERNAMES (all IPs)
+------------------------------------------------------------------------------
+Username  Failed attempts
+--------  ---------------
+alice     1
+carol     1
+
+6. RECOMMENDATIONS
+------------------------------------------------------------------------------
+- No action needed now. Keep monitoring your logs regularly.
+
+==============================================================================
+ END OF REPORT
+==============================================================================

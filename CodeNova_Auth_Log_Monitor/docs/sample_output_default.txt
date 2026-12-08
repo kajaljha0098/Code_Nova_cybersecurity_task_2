@@ -1,0 +1,128 @@
+==============================================================================
+ AUTHENTICATION LOG FAILURE & BRUTE-FORCE MONITOR - SECURITY REPORT
+==============================================================================
+Log source     : sample_logs/auth_sample.log
+Log period     : 2025-03-14 02:14:03  ->  2025-03-14 19:10:00
+Lines analysed : 44 (ignored non-login/invalid lines: 5)
+
+1. SUMMARY
+------------------------------------------------------------------------------
+Successful logins    : 7
+Failed logins        : 32
+IPs with failures    : 7
+Suspicious IPs       : 5
+Brute-force IPs      : 2
+OVERALL RISK LEVEL   : CRITICAL
+
+2. DETECTION SETTINGS
+------------------------------------------------------------------------------
+Suspicious IP : 3 or more failed logins in total
+Brute force   : 5 or more failed logins within 300 seconds
+
+3. FAILED LOGINS BY IP ADDRESS
+------------------------------------------------------------------------------
+IP address      Failures  Users  First failure        Last failure         Severity
+--------------  --------  -----  -------------------  -------------------  --------
+203.0.113.45    12        4      2025-03-14 02:14:03  2025-03-14 02:15:42  CRITICAL
+198.51.100.77   6         6      2025-03-14 14:20:05  2025-03-14 14:23:00  HIGH
+198.51.100.23   4         1      2025-03-14 10:05:12  2025-03-14 15:10:47  MEDIUM
+198.51.100.150  4         1      2025-03-14 12:30:00  2025-03-14 12:30:45  MEDIUM
+2001:db8::1234  3         1      2025-03-14 16:45:10  2025-03-14 18:05:41  MEDIUM
+192.0.2.15      2         1      2025-03-14 08:15:40  2025-03-14 08:15:52  LOW
+192.0.2.99      1         1      2025-03-14 18:00:02  2025-03-14 18:00:02  LOW
+
+4. ALERT DETAILS (suspicious and brute-force IPs)
+------------------------------------------------------------------------------
+
+[CRITICAL] 203.0.113.45
+    Type            : Brute-force attack
+    Total failures  : 12
+    Peak burst      : 12 failures in 99s (2025-03-14 02:14:03 -> 2025-03-14 02:15:42)
+    First failure   : 2025-03-14 02:14:03
+    Last failure    : 2025-03-14 02:15:42
+    Usernames targeted:
+        Username  Failures  First seen           Last seen
+        --------  --------  -------------------  -------------------
+        admin     4         2025-03-14 02:14:12  2025-03-14 02:15:42
+        root      4         2025-03-14 02:14:03  2025-03-14 02:15:33
+        test      2         2025-03-14 02:14:48  2025-03-14 02:15:24
+        ubuntu    2         2025-03-14 02:14:39  2025-03-14 02:15:15
+    !! WARNING: this IP logged in successfully AFTER the attack started:
+       - user 'admin' at 2025-03-14 02:16:10 (log line 14)
+       The account may be compromised - investigate immediately.
+
+[HIGH] 198.51.100.77
+    Type            : Brute-force attack
+    Total failures  : 6
+    Peak burst      : 6 failures in 175s (2025-03-14 14:20:05 -> 2025-03-14 14:23:00)
+    First failure   : 2025-03-14 14:20:05
+    Last failure    : 2025-03-14 14:23:00
+    Usernames targeted:
+        Username  Failures  First seen           Last seen
+        --------  --------  -------------------  -------------------
+        git       1         2025-03-14 14:23:00  2025-03-14 14:23:00
+        guest     1         2025-03-14 14:20:05  2025-03-14 14:20:05
+        oracle    1         2025-03-14 14:20:40  2025-03-14 14:20:40
+        postgres  1         2025-03-14 14:21:15  2025-03-14 14:21:15
+        support   1         2025-03-14 14:22:25  2025-03-14 14:22:25
+        user      1         2025-03-14 14:21:50  2025-03-14 14:21:50
+
+[MEDIUM] 198.51.100.23
+    Type            : Repeated failed logins
+    Total failures  : 4
+    Peak burst      : 1 failure in 0s (2025-03-14 10:05:12 -> 2025-03-14 10:05:12)
+    First failure   : 2025-03-14 10:05:12
+    Last failure    : 2025-03-14 15:10:47
+    Usernames targeted:
+        Username  Failures  First seen           Last seen
+        --------  --------  -------------------  -------------------
+        bob       4         2025-03-14 10:05:12  2025-03-14 15:10:47
+
+[MEDIUM] 198.51.100.150
+    Type            : Repeated failed logins
+    Total failures  : 4
+    Peak burst      : 4 failures in 45s (2025-03-14 12:30:00 -> 2025-03-14 12:30:45)
+    First failure   : 2025-03-14 12:30:00
+    Last failure    : 2025-03-14 12:30:45
+    Usernames targeted:
+        Username  Failures  First seen           Last seen
+        --------  --------  -------------------  -------------------
+        admin     4         2025-03-14 12:30:00  2025-03-14 12:30:45
+
+[MEDIUM] 2001:db8::1234
+    Type            : Repeated failed logins
+    Total failures  : 3
+    Peak burst      : 1 failure in 0s (2025-03-14 16:45:10 -> 2025-03-14 16:45:10)
+    First failure   : 2025-03-14 16:45:10
+    Last failure    : 2025-03-14 18:05:41
+    Usernames targeted:
+        Username  Failures  First seen           Last seen
+        --------  --------  -------------------  -------------------
+        root      3         2025-03-14 16:45:10  2025-03-14 18:05:41
+
+5. MOST TARGETED USERNAMES (all IPs)
+------------------------------------------------------------------------------
+Username  Failed attempts
+--------  ---------------
+admin     8
+root      7
+bob       6
+test      2
+ubuntu    2
+dave      1
+git       1
+guest     1
+oracle    1
+postgres  1
+
+6. RECOMMENDATIONS
+------------------------------------------------------------------------------
+- Block or rate-limit the IP addresses listed in section 4 at the firewall.
+- Enable account lockout / fail2ban-style tools after repeated failures.
+- Use strong unique passwords, SSH keys and multi-factor authentication.
+- Disable direct root login over SSH.
+- URGENT: reset passwords and review activity of accounts that logged in after an attack.
+
+==============================================================================
+ END OF REPORT
+==============================================================================

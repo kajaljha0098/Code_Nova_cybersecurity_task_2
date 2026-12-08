@@ -1,0 +1,9 @@
+2025-03-14 08:00:01 demo-server sshd[2101]: Accepted password for alice from 192.0.2.10 port 58276 ssh2
+2025-03-14 08:00:02 demo-server sshd[2102]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+2025-03-14 08:00:03 demo-server sshd[2103]: Received disconnect from 192.0.2.10 port 42709:11: disconnected by user
+2025-03-14 09:12:30 demo-server sshd[2104]: Accepted password for bob from 192.0.2.15 port 61163 ssh2
+2025-03-14 09:40:00 demo-server sshd[2105]: Failed password for carol from 192.0.2.20 port 55650 ssh2
+2025-03-14 09:40:20 demo-server sshd[2106]: Accepted publickey for carol from 192.0.2.20 port 45678 ssh2
+2025-03-14 13:05:05 demo-server sshd[2107]: Accepted password for dave from 192.0.2.30 port 57343 ssh2
+2025-03-14 15:01:01 demo-server sshd[2108]: Failed password for alice from 192.0.2.10 port 40014 ssh2
+2025-03-14 15:01:30 demo-server sshd[2109]: Accepted password for alice from 192.0.2.10 port 52165 ssh2

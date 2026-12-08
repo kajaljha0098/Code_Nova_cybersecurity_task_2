@@ -1,0 +1,45 @@
+2025-03-14 00:00:05 demo-server sshd[2101]: Server listening on 0.0.0.0 port 22.
+2025-03-14 02:14:03 demo-server sshd[2102]: Failed password for root from 203.0.113.45 port 46365 ssh2
+2025-03-14 02:14:12 demo-server sshd[2103]: Failed password for admin from 203.0.113.45 port 46204 ssh2
+2025-03-14 02:14:21 demo-server sshd[2104]: Failed password for root from 203.0.113.45 port 40872 ssh2
+2025-03-14 02:14:30 demo-server sshd[2105]: Failed password for admin from 203.0.113.45 port 63207 ssh2
+2025-03-14 02:14:39 demo-server sshd[2106]: Failed password for invalid user ubuntu from 203.0.113.45 port 47468 ssh2
+2025-03-14 02:14:48 demo-server sshd[2107]: Failed password for invalid user test from 203.0.113.45 port 60928 ssh2
+2025-03-14 02:14:57 demo-server sshd[2108]: Failed password for root from 203.0.113.45 port 53028 ssh2
+2025-03-14 02:15:06 demo-server sshd[2109]: Failed password for admin from 203.0.113.45 port 55082 ssh2
+2025-03-14 02:15:15 demo-server sshd[2110]: Failed password for invalid user ubuntu from 203.0.113.45 port 51615 ssh2
+2025-03-14 02:15:24 demo-server sshd[2111]: Failed password for invalid user test from 203.0.113.45 port 57030 ssh2
+2025-03-14 02:15:33 demo-server sshd[2112]: Failed password for root from 203.0.113.45 port 41003 ssh2
+2025-03-14 02:15:42 demo-server sshd[2113]: Failed password for admin from 203.0.113.45 port 59518 ssh2
+2025-03-14 02:16:10 demo-server sshd[2114]: Accepted password for admin from 203.0.113.45 port 43630 ssh2
+2025-03-14 08:02:11 demo-server sshd[2115]: Accepted password for alice from 192.0.2.10 port 58276 ssh2
+2025-03-14 08:02:12 demo-server sshd[2116]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+2025-03-14 08:02:13 demo-server sshd[2117]: Received disconnect from 192.0.2.10 port 42709:11: disconnected by user
+2025-03-14 08:15:40 demo-server sshd[2118]: Failed password for bob from 192.0.2.15 port 61163 ssh2
+2025-03-14 08:15:52 demo-server sshd[2119]: Failed password for bob from 192.0.2.15 port 55650 ssh2
+2025-03-14 08:16:05 demo-server sshd[2120]: Accepted password for bob from 192.0.2.15 port 45678 ssh2
+2025-03-14 09:30:45 demo-server sshd[2121]: Accepted publickey for carol from 192.0.2.20 port 57343 ssh2
+2025-03-14 10:05:12 demo-server sshd[2122]: Failed password for bob from 198.51.100.23 port 40014 ssh2
+2025-03-14 11:40:33 demo-server sshd[2123]: Failed password for bob from 198.51.100.23 port 52165 ssh2
+2025-03-14 12:00:00 demo-server sshd[2124]: Failed password for root from 999.999.1.1 port 22 ssh2
+this line is damaged and should be ignored by the parser
+
+2025-03-14 12:30:00 demo-server sshd[2125]: Failed password for admin from 198.51.100.150 port 47602 ssh2
+2025-03-14 12:30:15 demo-server sshd[2126]: Failed password for admin from 198.51.100.150 port 42155 ssh2
+2025-03-14 12:30:30 demo-server sshd[2127]: Failed password for admin from 198.51.100.150 port 52540 ssh2
+2025-03-14 12:30:45 demo-server sshd[2128]: Failed password for admin from 198.51.100.150 port 53135 ssh2
+2025-03-14 13:05:00 demo-server sshd[2129]: Accepted password for alice from 192.0.2.10 port 43201 ssh2
+2025-03-14 13:25:09 demo-server sshd[2130]: Failed password for bob from 198.51.100.23 port 52309 ssh2
+2025-03-14 14:20:05 demo-server sshd[2131]: Failed password for invalid user guest from 198.51.100.77 port 41420 ssh2
+2025-03-14 14:20:40 demo-server sshd[2132]: Failed password for invalid user oracle from 198.51.100.77 port 43889 ssh2
+2025-03-14 14:21:15 demo-server sshd[2133]: Failed password for invalid user postgres from 198.51.100.77 port 46932 ssh2
+2025-03-14 14:21:50 demo-server sshd[2134]: Failed password for invalid user user from 198.51.100.77 port 52305 ssh2
+2025-03-14 14:22:25 demo-server sshd[2135]: Failed password for invalid user support from 198.51.100.77 port 43255 ssh2
+2025-03-14 14:23:00 demo-server sshd[2136]: Failed password for invalid user git from 198.51.100.77 port 53480 ssh2
+2025-03-14 15:10:47 demo-server sshd[2137]: Failed password for bob from 198.51.100.23 port 58668 ssh2
+2025-03-14 16:45:10 demo-server sshd[2138]: Failed password for root from 2001:db8::1234 port 41613 ssh2
+2025-03-14 17:22:10 demo-server sshd[2139]: Accepted password for dave from 192.0.2.30 port 58145 ssh2
+2025-03-14 17:30:22 demo-server sshd[2140]: Failed password for root from 2001:db8::1234 port 60068 ssh2
+2025-03-14 18:00:02 demo-server sshd[2141]: Failed password for dave from 192.0.2.99 port 56718 ssh2
+2025-03-14 18:05:41 demo-server sshd[2142]: Failed password for root from 2001:db8::1234 port 40913 ssh2
+2025-03-14 19:10:00 demo-server sshd[2143]: Accepted publickey for carol from 192.0.2.20 port 42189 ssh2
